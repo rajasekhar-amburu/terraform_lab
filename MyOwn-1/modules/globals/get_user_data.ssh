@@ -1,0 +1,4 @@
+#!/bin/bash
+ip=$(ip route get 8.8.8.8 | head -1 | awk '{print $7}')
+username=$(ps -o user= -p $$ | awk '{print $1}')
+echo \{\"ip\":\"$ip\",\"username\":\"$username\"\}

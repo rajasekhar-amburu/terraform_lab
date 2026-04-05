@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.*.tfstate
+*.tfplan
+# Commit .terraform.lock.hcl for reproducible provider installs
+
+# Secrets — never commit real values
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Local keys (never commit real private keys)
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
